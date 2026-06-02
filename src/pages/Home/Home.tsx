@@ -10,11 +10,6 @@ export function Home() {
 
   return (
     <main className="home">
-      <div className="home__cosmos" aria-hidden="true">
-        <div className="home__zodiac-ring" />
-        <div className="home__stars" />
-      </div>
-
       <header className="home__header">
         <PlasmaBall size="lg" className="home__plasma" />
         <h1 className="home__title">

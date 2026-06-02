@@ -1,7 +1,13 @@
+import { CosmicBackground } from './shared/UI'
 import { Home } from './pages/Home'
 
 function App() {
-  return <Home />
+  return (
+    <>
+      <CosmicBackground />
+      <Home />
+    </>
+  )
 }
 
 export default App

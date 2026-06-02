@@ -1,0 +1,136 @@
+:root {
+  /* Oracle cosmos + retro kitsch */
+  --purple-abyss: #06040e;
+  --purple-deep: #0f0820;
+  --purple-mid: #1a1035;
+  --purple-surface: rgba(30, 18, 52, 0.88);
+  --purple-border: #5c4580;
+
+  --nebula-pink: rgba(236, 72, 153, 0.25);
+  --nebula-orange: rgba(255, 120, 60, 0.15);
+
+  --parchment: #f0e6d2;
+  --parchment-dim: #c9b896;
+  --cream: #f4e8c8;
+  --gold: #d4af37;
+  --gold-light: #f0d78c;
+  --gold-glow: rgba(212, 175, 55, 0.45);
+  --yellow-kitsch: #fff44f;
+
+  --plasma-purple: #a855f7;
+  --plasma-cyan: #22d3ee;
+
+  --text: #c4b5e8;
+  --text-h: var(--cream);
+  --text-accent: var(--gold-light);
+
+  --bg: var(--purple-deep);
+  --surface: var(--purple-surface);
+  --border: rgba(212, 175, 55, 0.4);
+
+  --font-display: 'Cinzel', 'Times New Roman', serif;
+  --font-mystic: 'Gowun Batang', 'Nanum Myeongjo', serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Gowun Batang', 'Nanum Myeongjo', serif;
+
+  --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.55);
+  --shadow-plasma: 0 0 40px rgba(168, 85, 247, 0.4);
+  --shadow-kitsch: 5px 5px 0 rgba(0, 0, 0, 0.85);
+
+  font: 18px/1.7 var(--font-body);
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--text);
+  background-color: var(--purple-abyss);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(6, 4, 14, 0.72) 0%,
+      rgba(15, 8, 32, 0.82) 45%,
+      rgba(6, 4, 14, 0.9) 100%
+    ),
+    url('/oracle-bg.png'),
+    radial-gradient(ellipse 70% 50% at 80% 20%, var(--nebula-pink), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 10% 80%, var(--nebula-orange), transparent 45%);
+  background-size: cover, cover, 100% 100%, 100% 100%;
+  background-position: center, center, center, center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: url('/constellation.svg');
+  background-size: min(120vw, 680px);
+  background-position: center 12%;
+  background-repeat: no-repeat;
+  opacity: 0.55;
+  animation: cosmos-drift 90s linear infinite;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 15% 25%, rgba(255, 255, 255, 0.5) 0%, transparent 1px),
+    radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.4) 0%, transparent 1px),
+    radial-gradient(circle at 45% 70%, rgba(255, 255, 255, 0.35) 0%, transparent 1px),
+    radial-gradient(circle at 72% 88%, rgba(255, 255, 255, 0.45) 0%, transparent 1px),
+    radial-gradient(circle at 28% 55%, rgba(255, 244, 79, 0.3) 0%, transparent 1.5px),
+    radial-gradient(circle at 62% 42%, rgba(255, 244, 79, 0.25) 0%, transparent 1px);
+  background-size: 100% 100%;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+@keyframes cosmos-drift {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  to {
+    transform: rotate(360deg) scale(1.02);
+  }
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-mystic);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+}

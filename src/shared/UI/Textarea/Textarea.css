@@ -1,0 +1,61 @@
+.fv-textarea-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.fv-textarea-label {
+  font-family: var(--font-mystic);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--yellow-kitsch);
+  text-shadow:
+    2px 2px 0 rgba(0, 0, 0, 0.9),
+    0 0 20px var(--gold-glow);
+}
+
+.fv-textarea {
+  width: 100%;
+  min-height: 128px;
+  padding: 16px 18px;
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--purple-deep);
+  background: linear-gradient(180deg, var(--parchment) 0%, #e5d9c0 100%);
+  resize: vertical;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.75);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.fv-textarea::placeholder {
+  color: var(--purple-border);
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.fv-textarea:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.8);
+}
+
+.fv-textarea:focus {
+  outline: none;
+  transform: translate(-2px, -2px);
+  box-shadow:
+    6px 6px 0 rgba(0, 0, 0, 0.8),
+    0 0 0 2px var(--yellow-kitsch),
+    0 0 24px rgba(168, 85, 247, 0.35);
+}
+
+.fv-textarea:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}

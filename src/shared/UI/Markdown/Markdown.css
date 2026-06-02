@@ -1,0 +1,56 @@
+.fv-markdown {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--cream);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.fv-markdown > :first-child {
+  margin-top: 0;
+}
+
+.fv-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.fv-markdown__heading {
+  margin: 1.25rem 0 0.75rem;
+  font-family: var(--font-mystic);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  text-shadow: 0 0 16px var(--gold-glow);
+}
+
+.fv-markdown__heading:first-child {
+  margin-top: 0;
+}
+
+.fv-markdown__paragraph {
+  margin: 0 0 1rem;
+}
+
+.fv-markdown__bold {
+  font-weight: 700;
+  color: var(--gold-light);
+}
+
+.fv-markdown__list {
+  margin: 0 0 1rem;
+  padding-left: 1.35rem;
+  list-style-type: disc;
+}
+
+.fv-markdown__item {
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+}
+
+.fv-markdown__item::marker {
+  color: var(--gold);
+}
+
+.fv-markdown__item:last-child {
+  margin-bottom: 0;
+}
